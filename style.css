@@ -1,0 +1,652 @@
+    @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+    *{
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+        font-family: "DM Sans", sans-serif;
+    }
+    h1, h2, h3{
+        font-family: "Space Grotesk", sans-serif;
+    }
+    html{
+        scroll-behavior: smooth;
+    }
+    /* CSS for Navbar */
+    nav{
+        height: 100px;
+        background-color: #0a1128;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        position: sticky;
+        top: 0;
+        z-index: 100;
+    }
+    nav > ul{
+        list-style-type: none;
+        display: flex;
+        gap: 15px;
+        font-size: 20px;
+        text-transform: capitalize;
+        color: #f8f9fa;
+    }
+    nav a{
+        text-decoration: none;
+        color: #f8f9fa;
+    }
+    nav > h1{
+        color: #e8b64c;
+        font-size: 50px;
+    }
+    .menu{
+        display: none;
+    }
+    /* style for Intro */
+    main{
+        padding: 80px 5%;
+        background-color: #0a1128;
+    }
+    .intro{
+        color: #f8f9fa;
+        width: 85%;
+        border-radius: 15px;
+        margin: 0 auto;
+        padding: 20px 40px;
+    }
+    .intro > h3{
+        font-size: 50px;
+        margin-bottom: 10px;
+        color: #f8f9fa;
+        font-style: italic;
+    }
+    .intro > h1{
+        font-size: 80px;
+        margin-bottom: 10px;
+        animation: textloading 2.5s steps(27) infinite alternate;
+        border-right: 4px solid #f8f9fa;
+        text-wrap: nowrap;
+        overflow: hidden;
+    }
+    .intro span{
+        color: #e8b64c;
+    }
+    @keyframes textloading {
+        from{
+            width: 0ch;
+        }
+        to{
+            width: 14.3ch;
+        }
+    }
+    .intro > h2{
+        font-size: 50px;
+        color: #9aa3b2;
+        margin-bottom: 15px;
+    }
+    .intro > p{
+        font-size: 30px;
+        width: 80%;
+        margin-bottom: 30px;
+    }
+    .intro > .btn{
+        display: inline-block;
+        padding: 15px 15px;
+        width: 20%;
+        max-width: 160px;
+        text-align: center;
+        white-space: nowrap;
+        border-radius: 15px;
+        font-size: 20px;
+        background: #f8f9fa;
+        font-weight: bold;
+        transition: all 0.4s ease-in;
+    }
+    .intro > .btn:hover{
+        background-color: #ffbf1d;
+    }
+    .intro > .btn{
+        text-decoration: none;
+        color: #111;
+    }
+    /* Style for About */
+    #About{
+        padding: 50px 10%;
+        width: 100%;
+        background-color: #0d1633;
+    }
+    .outer{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+    .heading{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        margin-bottom: 100px;
+    }
+    .outer > .heading > h2{
+        font-size: 70px;
+        letter-spacing: 1.5px;
+        color: #f8f9fa;
+    }
+    .outer > .heading > p{
+        font-size: 20px;
+        color: #9aa3b2;
+    }
+    .content{
+        background-color: #9aa3b2;
+        border-radius: 20px;
+        width: 70%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        padding: 15px 20px;
+        position: relative;
+    }
+    .content > .details{
+        display: flex;
+        gap: 20px;
+        font-size: 15px;
+        margin-bottom: 30px;
+    }
+    .content > h1{
+        font-size: 40px;
+        margin-top: 8%;
+        letter-spacing: 2px;
+    }
+    .content > p{
+        width: 90%;
+        padding: 10px;
+        text-align: justify;
+        text-indent: 40px;
+        font-size: 19px;
+        margin-bottom: 10px;
+        letter-spacing: 1.2px;
+        line-height: 25px;
+    }
+    .content > .btn{
+        display: inline-block;
+        padding: 15px 15px;
+        width: 20%;
+        max-width: 160px;
+        text-align: center;
+        border-radius: 15px;
+        font-size: 20px;
+        white-space: nowrap;
+        background: #f8f9fa;
+        font-weight: bold;
+        transition: all 0.4s ease-in;
+    }
+    .content > .btn:hover{
+        background-color: #ffbf1d;
+    }
+    .content > .btn{
+        text-decoration: none;
+        color: #111;
+    }
+    .content > .image{
+        background-image: url(./assets/profile.jpeg);
+        background-size: cover;
+        background-position: top;
+        border-radius: 50%;
+        height: 150px;
+        width: 150px;
+        position: absolute;
+        top: -75px;
+        left: 50%;
+        transform: translateX(-50%);
+        border: 4px solid #f8f9fa;
+    }
+    /* Sytle for Skills */
+    #Skills{
+        padding: 100px 10%;
+        background-color: #0a1128;
+        width: 100%;
+        color: #f8f9fa;
+    }
+    #Skills > h1{
+        font-size: 70px;
+        color: #f8f9fa;
+        text-align: center;
+    }
+    #Skills > p{
+        font-size: 20px;
+        color: #9aa3b2;
+        text-align: center;
+        margin-bottom: 15px;
+    }
+    .talent{
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+        gap: 30px;
+    }
+    .card{
+        background-color: #131c3d;
+        padding: 30px;
+        border-radius: 20px;
+        border-left: 4px solid #e8b64c;
+        color: #f8f9fa;
+        transition: all 0.4s ease-in;
+    }
+    .card:hover{
+        transform: translateY(-7px);
+        box-shadow: 2px 4px 15px #ffbf1d;
+        border-left: 4px solid #ffbf1d;
+    }
+    .card > h1{
+        font-size: 40px;
+        text-transform: capitalize;
+        margin-bottom: 10px;
+        letter-spacing: 2px;
+        color: #e8b64c;
+    }
+    .card > p{
+        font-size: 19px;
+        color: #cfd4dc;
+    }
+
+    /* Style for Project */
+
+    #Project{
+        padding: 100px 5%;
+        background-color: #0d1633;
+        width: 100%;
+        color: #f8f9fa;
+    }
+    #Project > h1{
+        font-size: 70px;
+        color: #f8f9fa;
+        text-align: center;
+        margin-bottom: 20px;
+    }
+    #Project > p{
+        font-size: 20px;
+        color: #9aa3b2;
+        text-align: center;
+        margin-bottom: 20px;
+    }
+    #Project > #hint{
+        font-size: 20px;
+        color: #9aa3b2;
+        text-align: center;
+        margin-bottom: 5%; 
+    }
+    .deepguard{
+        width: 65%;
+        padding: 2% 0;
+        margin: 0 auto;
+        background-color: #9aa3b2;
+        border-radius: 20px;
+        margin-bottom: 30px;
+        transition: all 0.4s ease;
+    }
+    .deepguard:hover{
+        box-shadow: 0px 0px 30px #ffbf1d;
+    }
+    .deepguard > h1{
+        text-align: center;
+        color: #111;
+        line-height: 40px;
+        padding: 30px 10px;
+        cursor: pointer;
+    }
+    .project-details{
+        padding: 0 10%;
+        color: #333;
+        font-size: 20px;
+        line-height: 35px;
+        overflow: hidden;
+        opacity: 0;
+        text-align: justify;
+        max-height: 0;
+        transition: max-height 2.5s ease, opacity 1.8s ease, padding 1.5s ease;
+    }
+    .deepguard.open .project-details{
+        opacity: 1;
+        max-height:500px;
+        padding: 20px 10%;
+    }
+    .toggle-icon{
+        font-size: 25px;
+        margin-left: 10px;
+        transition: transform 0.4s ease;
+    }
+    .deepguard.open .toggle-icon{
+        transform: rotate(180deg);
+    }
+    .deepguard > .btn{
+        display: block;
+        padding: 15px 15px;
+        width: 25%;
+        max-width: 160px;
+        margin: 0 auto;
+        text-align: center;
+        border-radius: 15px;
+        white-space: nowrap;
+        font-size: 18px;
+        background: #f8f9fa;
+        font-weight: bold;
+        transition: all 0.4s ease-in;
+    }
+    .deepguard > .btn:hover{
+        background-color: #ffbf1d;
+    }
+    .deepguard > .btn{
+        text-decoration: none;
+        color: #111;
+    }
+
+    /* Style for Contact */
+
+    #Contact{
+        padding: 100px 10%;
+        background-color: #0a1128;
+        width: 100%;
+        color: #f8f9fa;
+    }
+    #Contact > h1{
+        font-size: 70px;
+        color: #f8f9fa;
+        text-align: center;
+        margin-bottom: 20px;
+    }
+    #Contact > p{
+        font-size: 20px;
+        color: #9aa3b2;
+        text-align: center;
+        margin-bottom: 5%;
+    }
+    .contactForm{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .contactForm > form{
+        width: 60%;
+        background-color: #9aa3b2;
+        padding: 30px 30px;
+        border-radius: 20px;
+        margin-bottom: 30px;
+    }
+    .contactForm > form > label{
+        display: block;
+        font-size: 19px;
+        margin-bottom: 10px;
+        color: #111;
+        font-weight: bold;
+    }
+    .contactForm > form > input{
+        display: block;
+        font-size: 15px;
+        border: none;
+        padding: 10px;
+        width: 100%;
+        margin-bottom: 20px;
+        border-radius: 10px;
+    }
+    .contactForm > form > textarea{
+        display: block;
+        width: 100%;
+        margin-bottom: 25px;
+        font-size: 15px;
+        resize: none;
+        padding: 10px;
+        border-radius: 10px;
+    }
+    .contactForm > form > button{
+        width: 100%;
+        padding: 10px 20px;
+        font-size: 19px;
+        border: none;
+        border-radius: 10px;
+        font-weight: bold;
+        background-color: #f8f9fa;
+    }
+    .contactForm .error{
+        display: block;
+        color: #b3261e;
+        font-size: 13px;
+        margin-top: -15px;
+        margin-bottom: 15px;
+        min-height: 16px;
+    }
+    .contactForm input.invalid, .contactform textarea.invalid{
+        border: 2px solid #b3261e;
+    }
+    .contactForm input.valid, .contactform textarea.valid{
+        border: 2px solid #2e7d32;
+    }
+    .social{
+        font-size: 40px;
+        display: flex;
+        width: 60%;
+        padding: 15px 0;
+        border-radius: 20px;
+        margin: 0 auto;
+        background-color: #9aa3b2;
+        color: #222;
+        justify-content: space-around;
+        align-items: center;
+    }
+    .social a{
+        text-decoration: none;
+        color: #222;
+    }
+
+    .btn{
+        display: inline-block;
+        width: auto;
+        min-width: 160px;
+        max-width: 90%;
+        padding: 15px 30px;
+        text-align: center;
+        white-space: normal;
+    }
+
+    .content, .card, .deepguard, .contactForm > form{
+        box-shadow: 0 8px 30px rgba(0,0,0,0.35);
+    }
+
+    @keyframes revealup{
+        from{
+            opacity: 0;
+            transform: translateY(40px);
+        }
+        to{
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    .card, .deepguard, .contactForm > form, 
+    .content, #About > h1,h2,p , #Skills > h1 p, #Project > h1 p, #Contact > h1 p{
+        animation: revealup linear both;
+        animation-timeline: view();
+        animation-range: entry 0% cover 50%;
+    }
+
+    .footer{
+        background-color: #0a1128;
+        text-align: center;
+        padding: 15px 0;
+        font-weight: bold;
+        font-size: 18px;
+    }
+    .footer > p{
+        margin-top: -55px;
+        color: white;
+    }
+
+    /* Media Query Styling */
+
+    /* Tablet View */
+
+    @media (max-width:1024px){
+        .intro >h1{
+            font-size: 70px;
+        }
+        .intro >h2{
+            font-size: 36px;
+        }
+        .intro >p{
+            font-size: 22px;
+            width: 90%;
+        }
+        #Skills > h1,
+        #Project > h1,
+        #Contact > h1, 
+        .outer > .heading > h2{
+            font-size: 50px;
+        }
+        .card{
+            width: 100%;
+        }
+        .content >h1{
+            margin-top: 70px;
+        }
+        .content > .details{
+            flex-direction: column;
+            gap: 5px;
+            font-size: 12px;
+        }
+        .deepguard{
+            width: 85%;
+        }
+        .deepguard > .btn{
+            font-size: 17px;
+        }
+        .talent{
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 30px;
+        }
+        #contactForm{
+            width: 80%;
+        }
+        .social{
+            width: 80%;
+        }
+        .deepguard.open .project-details{
+        opacity: 1;
+        max-height:600px;
+        padding: 20px 10%;
+        }
+    }
+
+
+    /* mobile view */
+
+    @media (max-width: 768px) {
+        nav {
+            justify-content: space-between;
+            padding: 0 5%;
+
+        }
+        .menu{
+            display: block;
+            background: none;
+            border: none;
+            color: #f8f9fa;
+            font-size: 28px;
+            cursor: pointer;
+        }
+        nav > ul {
+            position: absolute;
+            top: 100px;
+            left: 0;
+            width: 100%;
+            background-color: #0a1128;
+            flex-direction: column;
+            gap: 0;
+            overflow: hidden;
+            max-height: 0;
+            transition: max-height 0.5s ease;
+        }
+        nav > ul.active{
+            max-height: 300px;
+        }
+        nav > ul li {
+            padding: 15px 0;
+            text-align: center;
+            width: 100%;
+        }
+        .intro{
+            width: 100%;
+            padding: 20px;
+        }
+        .intro > h1{
+            font-size: 30px;
+            animation: texttyping 2.5s steps(27) infinite alternate;
+            border-right: 4px solid #f8f9fa;
+            text-wrap: nowrap;
+            overflow: hidden;
+        }
+        @keyframes texttyping {
+            from{
+                width: 0ch;
+            }
+            to{
+                width: 15.1ch;
+            }
+        }
+        .intro > h2{
+            font-size: 28px;
+        }
+        .intro > p{
+            font-size: 18px;
+            width: 100%;
+        }
+        .content{
+            width: 92%;
+        }
+        .content > .details{
+            flex-direction: column;
+            gap: 5px;
+            font-size: 12px;
+        }
+        .content > p{
+            width: 100%;
+        }
+        .card{
+            width: 100%;
+            text-align: center;
+        }
+        .deepguard{
+            width: 92%;
+        }
+        .deepguard.open .project-details{
+        opacity: 1;
+        max-height:1000px;
+        padding: 20px 10%;
+        }
+        #contactForm {
+            width: 100%;
+        }
+        .social{
+            width: 100%;
+        }
+        .outer > .heading > h2,
+        #Skills > h1,
+        #Project > h1,
+        #Contact > h1{
+            font-size: 40px;
+            text-align: center;
+        }
+        .content > h1{
+            font-size: 28px;
+            margin-top: 80px;
+            text-align: center;
+        }
+        .card > h1{
+            font-size: 28px;
+        }
+        #Project > p,
+        #Project > #hint{
+            font-size: 16px;
+            text-align: center;
+        }
+    }
